@@ -1,10 +1,25 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
-- CLAUDE.md spells out the coworker workflow (branch + PR, Adam merges, Home Assistant changes arrive as files).
+- New **Add-on Sync** sidebar panel: see each repo's open pull requests with
+  their diffs, and approve, merge or close them.
+  After merging: update Private Add-on Sync in Home Assistant. For Approve,
+  Merge and Close, the token needs write access: a fine-grained token needs
+  **Contents** and **Pull requests** set to *Read and write* (a classic `repo`
+  token already works).
+- **Pull selected** installs the latest code from ticked repos right away, and
+  **Pull after merge** does it straight after merging.
   After merging: nothing.
-- No Claude Code `.claude/settings.json` in this public repo. CLAUDE.md now tells Claude to ask, in each session that needs to push, whether to add the git-push rule. Every PR now carries a changelog entry (see CLAUDE.md).
+- The add-on is rewritten in Python so it can serve the panel. Settings are
+  unchanged.
+  After merging: nothing.
+- CLAUDE.md spells out the coworker workflow (branch + PR, Adam merges, Home
+  Assistant changes arrive as files).
+  After merging: nothing.
+- No Claude Code `.claude/settings.json` in this public repo. CLAUDE.md now
+  tells Claude to ask, in each session that needs to push, whether to add the
+  git-push rule. Every PR now carries a changelog entry (see CLAUDE.md).
   After merging: nothing.
 
 ## 0.1.0
